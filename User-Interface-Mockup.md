@@ -1,1 +1,1 @@
-sdf
+![User Interface Mockups](https://raw.githubusercontent.com/CMPUT301F21T26/Habit-Tracker/main/doc/ui-mockup.png)
