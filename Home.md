@@ -1,1 +1,1 @@
-Welcome to the Habit-Tracker wiki!
+# Welcome to the Habit-Tracker wiki!
