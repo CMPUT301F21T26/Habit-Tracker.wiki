@@ -4,7 +4,7 @@
 
 Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | Steve Su
 
-## **Project 2 Deliverables**
+## **Project Part 2 Deliverables**
 * [Storyboard Sequences](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Storyboard-Sequences)
 * [Product Backlog](https://github.com/CMPUT301F21T26/Habit-Tracker/projects/2)
 * User Interface Mockups
