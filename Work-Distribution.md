@@ -24,4 +24,4 @@
 * Contributed to the UI mockup and its description
 ### Rahul Korde
 * Contributed to Story Board Sequence
-* Worked on 4-5 UI mockups and it's Description
+* Worked on 4-5 UI mockups and their Description
