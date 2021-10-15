@@ -2,8 +2,11 @@
 *Note Please fill in your own section
 
 ### Csongor Szepesvari
-* example
-* example
+* Ported product backlog to GitHub, created targets for Part 3, created priority levels, established basic GitHub structure
+* Translated backlog items into classes
+* Worked on CRC cards
+* Worked on storyboard
+* Some contributions to UI mockups
 ### Jejoon Ryu
 * example
 * example
