@@ -20,8 +20,8 @@
 * Contributed to product backlog
 * Worked on the github wiki
 ### Steve Su
-* example 
-* example
+* contributed to the storyboard sequence 
+* contributed to the UI mockup and its description
 ### Rahul Korde
 * example
 * example
