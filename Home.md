@@ -1,6 +1,7 @@
 # Welcome to the Habit-Tracker wiki!
 
 ##  Team Members  
+  
 
 Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | Steve Su
 
