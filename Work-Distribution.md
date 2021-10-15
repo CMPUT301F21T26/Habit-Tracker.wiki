@@ -11,8 +11,8 @@
 * example
 * example
 ### Raymond Mo
-* example 
-* example
+* Designed most of UI mockups
+* Contributed to storyboard sequence
 ### Harman Randhawa
 * Contributed to storyboard sequence
 * Contributed to product backlog
