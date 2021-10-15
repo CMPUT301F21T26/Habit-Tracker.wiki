@@ -1,6 +1,8 @@
 # Welcome to the Habit-Tracker wiki!
 
-Team Members: Csongor Szepesvari , Jejoon Ryu , Rahul Korde , Raymond Mo , Harman Randhawa, Steve
+##  Team Members  
+
+Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | Steve Su
 
 ## **Project 2 Deliverables**
 * [Storyboard Sequences](https://www.figma.com/file/pDTnFo3k7sdh7GGbCiYhEZ/Habit-Tracker-Storyboard?node-id=0%3A1)
