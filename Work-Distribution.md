@@ -5,11 +5,13 @@
 * Ported product backlog to GitHub, created targets for Part 3, created priority levels, established basic GitHub structure
 * Translated backlog items into classes
 * Worked on CRC cards
-* Worked on storyboard
+* Worked on storyboard sequences
 * Some contributions to UI mockups
 ### Jejoon Ryu
-* example
-* example
+* Created tasks for each user story
+* Contributed to CRC cards
+* Designed UI for an individual habit item
+* Contributed to the storyboard sequences
 ### Raymond Mo
 * Designed most of UI mockups
 * Contributed to storyboard sequence
