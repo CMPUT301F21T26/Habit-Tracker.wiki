@@ -1,7 +1,7 @@
 ## Sprint Meeting Plan (All meetings are at 9:00PM unless stated otherwise in Discord)
 * Monday: Sprint Planning
 * Thursday: Sprint Planning
-* Sunday: Weekly Meeting with TA
+* Saturday: Weekly Meeting with TA
 * All Other Days: Brief Meetings
 
 ## Meeting Minutes Format
