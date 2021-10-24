@@ -1,4 +1,5 @@
-## Sprint Meeting Plan (All meetings are at 9:00 PM unless stated otherwise in Discord)
+## Sprint Meeting Plan
+All meetings are at 9:00 PM unless stated otherwise in Discord
 * Sunday: Daily Sprint
 * Monday: Daily Sprint
 * Tuesday: Daily Sprint
