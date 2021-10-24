@@ -31,5 +31,5 @@ Week 1: Oct 16 - Oct 22
 
 Week 2: Oct 23 - Oct 30
 1. [Sat Oct 23, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/October-23,-2021-Saturday): Weekly Sprint Planning
-2. 
+2. [Sun Oct 24, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/October-24,-2021-Sunday): Daily Scrum
 
