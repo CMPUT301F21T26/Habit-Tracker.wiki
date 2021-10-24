@@ -8,8 +8,8 @@
 
 ### Progress
 - Jejoon: Implemented Habit class
-- Raymond: 
+- Raymond: Implemented Splash screen, started adding necessary design elements to project
 
 ### What to work on
 - Jejoon: Unit tests for Habit class, implement HabitEvent class
-- Raymond: 
+- Raymond: UI for login and signup
