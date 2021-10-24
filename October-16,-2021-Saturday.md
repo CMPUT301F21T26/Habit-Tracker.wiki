@@ -1,4 +1,4 @@
-## Weekly Sprint Planning (Oct 16 - Oct 23)
+## Weekly Sprint Planning (Oct 16 - Oct 22)
 ### Attendees
 1. Jejoon
 2. Raymond
