@@ -8,15 +8,6 @@ All meetings are at 9:00 PM unless stated otherwise in Discord
 * Friday: Daily Scrum
 * Saturday: Weekly Sprint Planning
 
-## Meeting Minutes Format
-
-* Date
-* Type of Meeting
-* Attendees
-* Individual - Assigned User Stories (only during weekly sprint planning)
-* General Comments
-* Clarifications
-
 ## Meeting Dates
 
 Week 1: Oct 16 - Oct 22
