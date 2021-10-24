@@ -1,7 +1,19 @@
-**Type of Meeting**: Sprint Planning / Going over any issues
+## Daily Scrum
+### Attendees
+1. Jejoon
+2. Raymond
+3. Rahul
+4. Harman
+5. Steve 
 
-**Attendees**: Jejoon, Raymond, Rahul, Harman, Steve, (Csongor unable to attend due to illness)
+(Csongor unable to attend due to illness)
 
-**General Comments**: We need to start pumpin' out some work boys.
+### General Comment 
 
-**Clarifications**:
+### Progress
+- Jejoon: Implemented HabitEvent class. Unit tests and javadoc for HabitEvent class
+- Raymond: 
+
+### What to work on
+- Jejoon: UI for a habit item
+- Raymond: 
