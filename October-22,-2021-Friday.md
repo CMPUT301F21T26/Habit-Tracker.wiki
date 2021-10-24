@@ -9,8 +9,8 @@
 
 ### Progress
 - Jejoon: Implemented UI for a habit item
-- Raymond: Changed login & signup activities into fragments; created nav graph for them; 
+- Raymond: Changed login & signup activities into fragments; created nav graph for them; user creation finished for signup page
 
 ### What to work on
 - Jejoon: today's habits UI
-- Raymond: signup/creation of users in database
+- Raymond: bottom navigation bar and toolbar; other UI stuff
