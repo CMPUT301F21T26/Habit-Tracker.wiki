@@ -11,7 +11,7 @@
 
 
 ### Progress
-- Raymond: Toolbar mostly finished, created sign out function, navigation of task bar (bottom navigation bar) basically finished
+- Raymond: Toolbar mostly finished, created sign out function, navigation of task bar (bottom navigation bar) basically finished, view and edit habit UI finished
 
 ### What to work on
 - Raymond: UI tests
