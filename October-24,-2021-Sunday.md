@@ -10,7 +10,7 @@
 
 
 ### Progress
-*Raymond: Toolbar mostly finished, created sign out function, navigation of task bar (bottom navigation bar) basically finished
+- Raymond: Toolbar mostly finished, created sign out function, navigation of task bar (bottom navigation bar) basically finished
 
 ### What to work on
-*Raymond: UI tests
+- Raymond: UI tests
