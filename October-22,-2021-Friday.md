@@ -2,6 +2,7 @@
 ### Attendees
 1. Jejoon
 2. Raymond
+3. Rahul
 
 ### General Comment 
 - Decided to use camel case for xml ids.
@@ -10,7 +11,9 @@
 ### Progress
 - Jejoon: Implemented UI for a habit item
 - Raymond: Changed login & signup activities into fragments; created nav graph for them; user creation finished for signup page
+- Rahul: Working on the 301 labs and Code Conventions
 
 ### What to work on
 - Jejoon: today's habits UI
 - Raymond: bottom navigation bar and toolbar; other UI stuff
+- Rahul: 301 Labs and Habit Plan Class implementation
