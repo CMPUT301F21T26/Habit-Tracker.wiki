@@ -12,6 +12,11 @@
 
 ### Progress
 - Raymond: Toolbar mostly finished, created sign out function, navigation of task bar (bottom navigation bar) basically finished, view and edit habit UI finished
+- Jejoon: 
+    1. Custom adapter for RecyclerView
+    2. Displaying today's habits
+    3. Enabled Safe Args
 
 ### What to work on
 - Raymond: UI tests, Habit Event card UI
+- Jejoon: User can add habit from UI
