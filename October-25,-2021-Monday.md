@@ -15,3 +15,4 @@
 
 ### What to work on
 - Raymond: Profile UI, Habit Event card UI
+- Steve: Create tests for onClick and storeData as well, put optional habit event photos uri into database
