@@ -16,7 +16,10 @@
     1. Custom adapter for RecyclerView
     2. Displaying today's habits
     3. Enabled Safe Args
+- Steve: pulled from main branch and designed workflow of how to store habits into db. 
+
 
 ### What to work on
 - Raymond: UI tests, Habit Event card UI
 - Jejoon: User can add habit from UI
+- Steve: Actual implementation of storing habits into database. 
