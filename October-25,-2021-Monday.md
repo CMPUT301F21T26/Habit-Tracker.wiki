@@ -11,6 +11,7 @@
 
 ### Progress
 - Raymond: Mostly finished UI tests for the signup and login pages; Made add/view/edit habit UI more small screen friendly
+- Steve: Added few methods that saves the habits into firebase in addHabitFragment 
 
 ### What to work on
 - Raymond: Profile UI, Habit Event card UI
