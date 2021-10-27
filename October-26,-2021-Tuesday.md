@@ -1,4 +1,5 @@
-## Sprint Review
+## Daily Scrum
+
 ### Attendees
 1. Jejoon
 2. Raymond
@@ -7,4 +8,7 @@
 
 ### General Comment
 
-### Tasks Left to do
+### Progress
+
+
+### What to work on
