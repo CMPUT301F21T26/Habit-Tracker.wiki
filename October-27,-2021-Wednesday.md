@@ -13,5 +13,5 @@
 ### Progress
 - Rahul: 
 
-### What to Work On
+### What to work on
 - Rahul: Testing completed User Stories, the first one being Adding Habit User story.
