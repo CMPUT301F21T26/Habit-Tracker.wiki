@@ -26,3 +26,4 @@
 - Jejoon: User can add habit from UI
 - Steve: Actual implementation of storing habits into database. 
 - Rahul: Completion of Habit-Plan class.
+- Harman: Test adding habit
