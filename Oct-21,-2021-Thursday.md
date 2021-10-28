@@ -13,6 +13,7 @@
 ### Progress
 - Jejoon: Implemented HabitEvent class. Unit tests and javadoc for HabitEvent class
 - Raymond: 
+- Harman: Working on add habit UI
 
 ### What to work on
 - Jejoon: UI for a habit item
