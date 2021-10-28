@@ -18,6 +18,7 @@
     3. Enabled Safe Args
 - Steve: pulled from main branch and designed workflow of how to store habits into db. 
 - Rahul: Started working on Habit-Plan class.
+- Harman: 
 
 
 ### What to work on
