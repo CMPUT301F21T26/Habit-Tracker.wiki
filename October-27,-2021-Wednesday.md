@@ -11,7 +11,7 @@
 ### General comments
 
 ### Progress
-- Rahul: Scrapping Habit-Plan class. Working on Testing.
+- Rahul: Testing Completed User Stories.
 
 ### What to work on
-- Rahul: Testing completed User Stories, the first one being Adding Habit User story.
+- Rahul: Testing Adding Habit User story.
