@@ -17,9 +17,11 @@
     2. Displaying today's habits
     3. Enabled Safe Args
 - Steve: pulled from main branch and designed workflow of how to store habits into db. 
+- Rahul: Started working on Habit-Plan class.
 
 
 ### What to work on
 - Raymond: UI tests, Habit Event card UI
 - Jejoon: User can add habit from UI
 - Steve: Actual implementation of storing habits into database. 
+- Rahul: Completion of Habit-Plan class.
