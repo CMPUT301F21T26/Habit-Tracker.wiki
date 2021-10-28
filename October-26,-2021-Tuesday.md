@@ -11,8 +11,10 @@
 ### Progress
 - Raymond: Mostly finished profile UI; fixed some bugs
 - Steve: Designing the structure of storing image uri of habit event into db 
+- Harman: Finished picking the days for habits
 
 
 ### What to work on
 - Raymond: Work on profile's habits tab (i.e. show all their habits)
 - Steve: Continue to design structure of storing image URI of habit event into db
+- Harman: Separating finished habits from in progress ones
