@@ -13,8 +13,8 @@
 ### Progress
 - Rahul: Testing Completed User Stories.
 - Raymond: Worked on profile and getting habits tab to show all user's habits
--Harman: Worked on adding privacy to habits and the UI
+- Harman: Worked on adding privacy to habits and the UI
 
 ### What to work on
 - Rahul: Testing Adding Habit User story.
--Harman: Separating in progress vs finished habits.
+- Harman: Separating in progress vs finished habits.
