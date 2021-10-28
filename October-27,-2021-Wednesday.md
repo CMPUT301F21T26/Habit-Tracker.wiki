@@ -1,3 +1,5 @@
+## Daily Scrum
+
 ### Attendees 
 - Jejoon
 - Raymond
@@ -6,5 +8,10 @@
 - Harman
 - Rahul
 
-### General comment
+### General comments
 
+### Progress
+- Rahul: 
+
+### What to Work On
+- Rahul: Testing completed User Stories, the first one being Adding Habit User story.
