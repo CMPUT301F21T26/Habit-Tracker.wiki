@@ -15,4 +15,4 @@
 
 ### What to work on
 - Raymond: Work on profile's habits tab (i.e. show all their habits)
--Steve: Continue to design structure of storing image URI of habit event into db
+- Steve: Continue to design structure of storing image URI of habit event into db
