@@ -17,5 +17,5 @@
 
 ### What to work on
 - Rahul: Testing Adding Habit User story.
-- Raymond: View/Edit habit event UI
+- Raymond: View/Edit habit event UI, habit event item UI
 - Harman: Separating in progress vs finished habits.
