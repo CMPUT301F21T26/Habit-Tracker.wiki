@@ -1,7 +1,11 @@
 ## Daily Scrum
 
 ### Attendees
-
+- Raymond
+- Harman
+- Rahul
+- Csongor
+- Jejoon
 
 ### General Comment
 
