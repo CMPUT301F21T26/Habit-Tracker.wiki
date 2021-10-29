@@ -1,5 +1,5 @@
-## Daily Scrum
-- All icons, logos, and images are created by [Raymond Mo](https://github.com/rmo1ualberta) and are free to use as under the MIT license.
+## Icons, Logos, Images
+- All icons, logos, and images are created by [Raymond Mo](https://github.com/rmo1ualberta) and are free to use as under the MIT license (unless stated otherwise).
 
 
 ## Fonts
