@@ -12,6 +12,7 @@
 - Raymond: Mostly finished profile UI; fixed some bugs
 - Steve: Designing the structure of storing image uri of habit event into db 
 - Harman: Finished picking the days for habits
+- Jejoon: Store added habit in db; Refactor AddHabitFragment; Merge the two collections used to store habits into one
 
 
 ### What to work on
