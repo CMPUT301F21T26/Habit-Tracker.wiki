@@ -19,3 +19,4 @@
 - Raymond: Work on profile's habits tab (i.e. show all their habits)
 - Steve: Continue to design structure of storing image URI of habit event into db
 - Harman: Separating finished habits from in progress ones
+- Jejoon: Use DatePicker to get the habit start date from the user.
