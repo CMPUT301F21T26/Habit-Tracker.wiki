@@ -20,3 +20,4 @@
 - Rahul: Testing Adding Habit User story.
 - Raymond: View/Edit habit event UI, habit event item UI
 - Harman: Separating in progress vs finished habits.
+- Jejoon: Show habit plan in the view; Reset today habit everyday
