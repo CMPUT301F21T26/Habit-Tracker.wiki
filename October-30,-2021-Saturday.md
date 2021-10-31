@@ -20,14 +20,16 @@
 - **02.03.01**: Raymond
 - **02.04.01**: Raymond
 - **02.05.01**: Raymond
-- **02.06.01**: Jejoon
+- **02.06.01**: Jejoon  
 
-- **UML class diagram**: Jejoon
-- **Storyboard sequences**: Steve, Harman
-- **UI Mockups**: Steve, Harman
-- **Code documentation (Javadocs)**: Jejoon, Csongor
-- **Github Issues**: Jejoon, Csongor
-- **Wiki**: everyone
+***
+
+* **UML class diagram**: Jejoon
+* **Storyboard sequences**: Steve, Harman
+* **UI Mockups**: Steve, Harman
+* **Code documentation (Javadocs)**: Jejoon, Csongor
+* **Github Issues**: Jejoon, Csongor
+* **Wiki**: everyone
 
 ### General Comment
 
