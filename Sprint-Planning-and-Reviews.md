@@ -35,7 +35,7 @@ Week 3: Oct 30 - Nov 5
 1. [Sat Oct 30, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/October-30,-2021-Saturday): Weekly Sprint Planning
 2. [Sun Oct 31, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/October-31,-2021-Sunday): Daily Scrum
 3. [Mon Nov 1, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-1,-2021-Monday): Daily Scrum
-5. [Tue Nov 2, 2021](): Daily Scrum
-5. [Wed Nov 3, 2021](): Sprint Review
-4. [Thu Nov 4, 2021](): Daily Scrum
-5. [Fri Nov 5, 2021](): Daily Scrum
+5. [Tue Nov 2, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-2,-2021-Tuesday): Daily Scrum
+5. [Wed Nov 3, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-3,-2021-Wednesday): Sprint Review
+4. [Thu Nov 4, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-4,-2021-Thursday): Daily Scrum
+5. [Fri Nov 5, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-5,-2021-Friday): Daily Scrum
