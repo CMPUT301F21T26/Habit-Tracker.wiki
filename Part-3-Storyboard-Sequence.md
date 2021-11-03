@@ -1,1 +1,1 @@
-[Storyboard Sequence](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/Habit%20Tracker%20Storyboard-1.png)
+![Storyboard Sequence](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/Habit%20Tracker%20Storyboard-1.png)
