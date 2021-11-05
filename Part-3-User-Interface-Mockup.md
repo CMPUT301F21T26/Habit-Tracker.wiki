@@ -1,1 +1,1 @@
-![UI Mockup]()
+![UI Mockup](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/User%20Interface%20Mockup.png)
