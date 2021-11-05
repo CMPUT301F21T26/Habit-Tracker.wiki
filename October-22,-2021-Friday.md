@@ -19,4 +19,4 @@
 - Jejoon: today's habits UI
 - Raymond: bottom navigation bar and toolbar; other UI stuff
 - Rahul: 301 Labs and Habit Plan Class implementation
-- Csongor: still sign-in and view/edit/delete habit, waiting on UI stuff
+- Csongor: Go over new login/signup method
