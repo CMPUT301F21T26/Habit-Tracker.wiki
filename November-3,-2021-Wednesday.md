@@ -9,8 +9,8 @@
 
 ### General comments
 Our project's code design is bad:
-    - User class is not effectively used in the code.
-    - The application gets the user data every time it creates certain views
+- User class is not effectively used in the code.
+- The application gets the user data every time it creates certain views
 Have to decide whether to refactor the code design for part 3 or part 4
 
 ### Progress
