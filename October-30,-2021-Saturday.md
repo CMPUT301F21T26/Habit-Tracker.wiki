@@ -24,7 +24,7 @@
 
 ***
 
-* **UML class diagram**: Jejoon
+* **UML class diagram**: Jejoon, Csongor
 * **Storyboard sequences**: Steve, Harman
 * **UI Mockups**: Steve, Harman
 * **Code documentation (Javadocs)**: Jejoon, Csongor
