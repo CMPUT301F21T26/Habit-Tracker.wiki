@@ -2,6 +2,7 @@
 ### Attendees
 1. Jejoon
 2. Raymond
+3. Csongor
 
 ### General Comment
 - Every member needs to be aware of the requirements for part 3.
