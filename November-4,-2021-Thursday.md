@@ -9,6 +9,7 @@
 
 ### General comments
 We decided to refactor the code design and finished the refactoring.
+
 One more refactoring to do: Instead of defining methods that access db in User class, they should be defined in UserController.
 
 ### Progress
