@@ -8,6 +8,7 @@
 - Rahul (Attended another meeting with the TA for the Sprint Planning meeting as well)
 
 ### General comments
+To use snapshot listeners for user document, User class needs to extend Observable and classes that need to modify as the user updates must implement Observer.
 
 ### Progress
 - Raymond: updated UserTest, attempted to work on ViewHabitEventFragmentTest, separated login and sign up tests
