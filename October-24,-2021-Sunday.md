@@ -19,6 +19,7 @@
 - Steve: pulled from main branch and designed workflow of how to store habits into db. 
 - Rahul: Started working on Habit-Plan class.
 - Harman: Working on the UI for adding habit
+- Csongor: Clicking Custom adapter items in recycler view
 
 
 ### What to work on
@@ -27,3 +28,4 @@
 - Steve: Actual implementation of storing habits into database. 
 - Rahul: Completion of Habit-Plan class.
 - Harman: Test adding habit
+- Csongor: Implement view/edit/delete as soon as UIs are done
