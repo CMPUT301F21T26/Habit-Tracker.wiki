@@ -32,6 +32,6 @@
 * **Wiki**: everyone
 
 ### General Comment
-
+Implementing the user stories is done. We just have to come up with unit tests for model classes and intent testing for each user story.
 
 ### Clarification
