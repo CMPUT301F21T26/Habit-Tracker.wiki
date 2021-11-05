@@ -1,0 +1,5 @@
+![Habit](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part3/crc-cards/Habit.png)
+![HabitEvent](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part3/crc-cards/HabitEvent.png)
+![Permission](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part3/crc-cards/Permission.png)
+![User](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part3/crc-cards/User.png)
+![UserController](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part3/crc-cards/UserController.png)
