@@ -9,14 +9,14 @@ Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | S
 * [Storyboard Sequences](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Storyboard-Sequences)
 * [Product Backlog](https://github.com/CMPUT301F21T26/Habit-Tracker/projects/2)
 * [User Interface Mockup](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/User-Interface-Mockup)
-* [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/CRC-Cards)
+* [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-2-CRC-Cards)
 * [Work Distribution](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Work-Distribution)
 
 ## **Project Part 3 Deliverables**
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Sprint-Planning-and-Reviews)
 * [Updated Storyboard Sequence](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-3-Storyboard-Sequence)
 * [Updated User Interface Mockup](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-3-User-Interface-Mockup)
-* [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/CRC-Cards-for-Part-3)
+* [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-3-CRC-Cards)
 
 ## **Credits/References**
 * [Design Credits](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Design-Credits)
