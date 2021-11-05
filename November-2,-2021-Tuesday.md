@@ -5,7 +5,7 @@
 - Jejoon
 - Csongor
 - Raymond
-- Rahul
+- Rahul (Attended another meeting with the TA for the Sprint Planning meeting as well)
 
 ### General comments
 
