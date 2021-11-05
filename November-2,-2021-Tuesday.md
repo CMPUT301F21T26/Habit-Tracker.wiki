@@ -14,8 +14,10 @@
 - Csongor: still fighting Android Studio
 - Rahul: Working on the Habit Title and Habit reasoning tests.
 - Harman: made some updates to storyboard sequence
+- Steve: updated a few storyboard sequences
 ### What to work on
 - Raymond: Finish ViewHabitEventFragmentTest, start to work on rest of habit event tests
 - Csongor: Go over refactor and implement remainders on top
 - Rahul: Complete the tests
 - Harman: go over refactor and update the storyboards
+- Steve: Finishing up updating UI mockup
