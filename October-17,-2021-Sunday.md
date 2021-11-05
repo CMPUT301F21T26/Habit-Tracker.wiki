@@ -15,4 +15,4 @@
 ### What to work on
 - Jejoon: Unit tests for Habit class, implement HabitEvent class
 - Raymond: UI for login and signup
-- Csongor: Once UIs for Habit details are done, implement functionality for View/Edit/Delete habit.
+- Csongor: Waiting for UI completion
