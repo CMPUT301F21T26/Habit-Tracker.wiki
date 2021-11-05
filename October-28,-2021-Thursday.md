@@ -19,4 +19,4 @@
 ### What to work on
 - Raymond: View/Edit habit event UI
 - Jejoon: Create an empty habit event when the user finishes a habit.
-- Csongor: begin implementing some UI tests
+- Csongor: begin implementing some UI tests, help Raymond w/ habit events in DB
