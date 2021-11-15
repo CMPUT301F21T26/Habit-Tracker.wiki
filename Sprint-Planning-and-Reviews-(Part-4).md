@@ -11,4 +11,4 @@ All meetings are at 9:00 PM unless stated otherwise in Discord
 ## Meeting Dates
 
 Week 1: Nov 14-20
-1. [Sun Nov 14, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-14,-2021-Sunday)
+1. [Sun Nov 14, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-14,-2021-Sunday): Weekly Sprint Planning
