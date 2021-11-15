@@ -16,5 +16,5 @@
 
 ### General Comment
 - Need to clarify US 01.08.02: is the user allowed to reorder only all habits, or the today habits as well?
-- We will try to finish the implementation of the user stories by Nov 24th.
+- We will finish the implementation of the user stories by Nov 24th.
 
