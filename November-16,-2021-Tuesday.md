@@ -1,6 +1,9 @@
 ## Daily Scrum
 ### Attendees
 1. Raymond
+2. Jejoon
+3. Harman
+4. Steve
 
 ### General Comment
 
