@@ -9,8 +9,8 @@
 
 ### Progress
 - Jejoon: 
-- Raymond: 
+- Raymond: Created Notification panel UI, animated splash screen and some other transitions, refactored profile fragment to allow reusage when viewing other users
 
 ### What to work on
 - Jejoon: 
-- Raymond: 
+- Raymond: Search for users function, reordering habits
