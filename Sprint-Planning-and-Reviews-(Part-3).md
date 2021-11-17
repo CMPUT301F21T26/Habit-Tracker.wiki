@@ -43,8 +43,8 @@ Week 4: Nov 6 - Nov 13
 - Reading Week
 
 Week 5: Nov 14 - Nov 19
-1. [Sun Nov 14, 2021]()
-2. [Mon Nov 15, 2021]()
+1. [Sun Nov 14, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-14,-2021-Sunday)
+2. [Mon Nov 15, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-15,-2021-Monday)
 3. [Tue Nov 16, 2021]()
 4. [Wed Nov 17, 2021]()
 5. [Thu Nov 18, 2021]()
