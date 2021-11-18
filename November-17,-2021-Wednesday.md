@@ -6,9 +6,9 @@
 ### General Comment
 
 ### Progress
-- Jejoon: None
+- Jejoon:
 - Raymond: 
 
 ### What to work on
-- Jejoon: following and sharing public habits
+- Jejoon: 
 - Raymond: 
