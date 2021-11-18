@@ -19,5 +19,8 @@ Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | S
 * [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-3-CRC-Cards)
 * [Object-Oriented Analysis (UML)](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-3-Object-Oriented-Analysis-(UML))
 
+## **Project Part 4 Deliverables**
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Sprint-Planning-and-Reviews-(Part-4))
+
 ## **Credits/References**
 * [Design Credits](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Design-Credits)
