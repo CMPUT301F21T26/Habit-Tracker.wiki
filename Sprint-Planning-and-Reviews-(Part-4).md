@@ -19,3 +19,4 @@ Week 2: Nov 14-20
 3. [Tue Nov 16, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-16,-2021-Tuesday): Daily Scrum
 4. [Wed Nov 17, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-17,-2021-Wednesday): Daily Scrum
 5. [Thu Nov 18, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-18,-2021-Thursday): Daily Scrum
+6. [Fri Nov 19, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-19,-2021-Friday): Daily Scrum
