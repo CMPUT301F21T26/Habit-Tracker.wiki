@@ -1,4 +1,4 @@
-## Daily Scrum
+## Sprint Review
 ### Attendees
 1. Steve
 2. Harman
