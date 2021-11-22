@@ -13,4 +13,4 @@
 - Raymond: Just chillin' again. Fixed one bug.
 
 ### What to work on
-- Raymond: Write intent tests for following user stories
+- Raymond: Write intent tests for following user stories. WAX ON WAX OFF
