@@ -1,0 +1,1 @@
+![UI Mockup](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/User%20Interface%20Mockup.png)
