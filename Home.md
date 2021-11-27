@@ -22,6 +22,8 @@ Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | S
 
 ## **Project Part 4 Deliverables**
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Sprint-Planning-and-Reviews-(Part-4))
+* [Updated Storyboard Sequence](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-4-Storyboard-Sequence)
+* [Updated User Interface Mockup](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Part-4-User-Interface-Mockup)
 
 ## **Credits/References**
 * [Design Credits](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Design-Credits)
