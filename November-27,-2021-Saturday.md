@@ -12,4 +12,4 @@
 - Raymond: Finish intent test for choosing image, camera, fix glide load bug
 
 ### What to work on
-- Raymond:
+- Raymond: add some class objects to UML diagram
