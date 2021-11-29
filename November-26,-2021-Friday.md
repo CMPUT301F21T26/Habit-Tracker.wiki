@@ -10,6 +10,7 @@ WE NEED REASONABLE INPUTS
 
 ### Progress
 - Raymond: Bug fixes, visual adjustments.
+- Csongor: Computer fixed! Involved resetting everything :(.
 
 ### What to work on
 - Raymond: write intent test for choosing image and camera app, update UI mockup and storyboard
