@@ -13,6 +13,7 @@
 - Raymond: Bug fixes
 - Steve: None
 - Harman: Mess around with app trying to find bugs
+- Jejoon: Separate _UserController_ into _UserController_, _HabitController_, _HabitEventController_
 
 ### What to work on
 - Raymond: intent testing for following user stories
