@@ -9,12 +9,15 @@
 ### User Stories to Implement & Assigned Members
 - **06.01.01**: Harman, Steve
 - **06.01.02**: Harman, Steve
+
 ### User Stories Testing
 - **05.01.01**: Raymond
 - **05.02.01**: Raymond
 - **05.03.01**: Raymond
+
 ### Others
 - Jejoon: Refactoring, CRC cards, UML class diagram
+
 **Members will be implementing tests for the user stories they are responsible for**
 
 ### General Comment
