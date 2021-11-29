@@ -11,11 +11,11 @@
 ### Progress
 - Raymond: Didn't do anything, just chillin'.
 - Steve: Finished with camera taking picture as habit event
-- Harman: 
+- Harman: Finished with camera taking picture as habit event
 - Jejoon: Fix bug where photo URL was not stored in db
 
 ### What to work on
 - Raymond: Write intent tests
 - Steve: saving the stored image's URL into db
-- Harman: 
+- Harman: saving the stored image's URL into db
 - Jejoon: find bugs and remove them
