@@ -18,7 +18,7 @@
 ### Others
 - Jejoon: Refactoring, CRC cards, UML class diagram
 
-**Members will be implementing tests for the user stories they are responsible for**
+- **Members will be implementing tests for the user stories they are responsible for**
 
 ### General Comment
 - Demo finished today for part 3. Need to be more prepared for part 4 demo.
