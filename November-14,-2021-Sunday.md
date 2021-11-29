@@ -6,7 +6,7 @@
 4. Harman
 
 ### User Stories to Implement & Assigned Members
-- **01.08.02**: 
+- **01.08.02**: Jejoon
 - **01.09.01**: Csongor
 - **02.03.01**: Harman
 - **02.03.02**: Steve, Harman, Rahul
