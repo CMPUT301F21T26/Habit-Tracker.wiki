@@ -10,6 +10,8 @@
 
 ### Progress
 - Raymond: Finish intent test for choosing image, camera, fix glide load bug
+- Csongor: Visual Indicator class created, extends progress bar, the only real difference being auto-updated using a ratio. Debugged a doubling up of calls in some scenarios.
 
 ### What to work on
 - Raymond: add some class objects to UML diagram
+- Csongor: Finish everything surrounding visual indicator, including tests
