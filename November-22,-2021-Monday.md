@@ -11,6 +11,8 @@
 
 ### Progress
 - Raymond: Bug fixes
+- Steve: None
 
 ### What to work on
 - Raymond: intent testing for following user stories
+- Steve: Start implementing maps and saving location from within app
