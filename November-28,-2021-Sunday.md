@@ -11,7 +11,9 @@
 ### Progress
 - Raymond: Worked on UML, update UI mockup and storyboard, fix Glide load bug
 - Harman: Worked on testing reordering habit
+- Jejoon: CRC cards, UML diagram, create AuthController, fix github action error
 
 ### What to work on
 - Raymond: Polishing everything
 - Harman: Continue testing/looking for bugs manually
+- Jejoon: Polishing everything
