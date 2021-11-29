@@ -13,6 +13,7 @@
 - Steve: started with implementing map with map SDK, trying to set default location as Edmonton.
 - Csongor: Computer has technical issues, will not be able to make progress until they are fixed.
 - Harman: working on map fragment with others
+- Jejoon: Set up Maps SDK for Android
 
 ### What to work on
 - Raymond: Bug fixes
