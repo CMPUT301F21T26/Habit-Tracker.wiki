@@ -12,6 +12,7 @@
 ### Progress
 - Raymond: Bug fixes
 - Steve: None
+- Harman: Mess around with app trying to find bugs
 
 ### What to work on
 - Raymond: intent testing for following user stories
