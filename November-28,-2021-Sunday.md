@@ -10,6 +10,8 @@
 
 ### Progress
 - Raymond: Worked on UML, update UI mockup and storyboard, fix Glide load bug
+- Harman: Worked on testing reordering habit
 
 ### What to work on
 - Raymond: Polishing everything
+- Harman: Continue testing/looking for bugs manually
