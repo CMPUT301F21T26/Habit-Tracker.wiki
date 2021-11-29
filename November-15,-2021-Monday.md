@@ -5,12 +5,12 @@
 3. Steve
 
 ### General Comment
-
+- UserController is too big and has too many responsibilities. Need to break this class into multiple classes.
 
 ### Progress
-- Jejoon: 
+- Jejoon: N/A
 - Raymond: Created Notification panel UI, animated splash screen and some other transitions, refactored profile fragment to allow reusage when viewing other users
 
 ### What to work on
-- Jejoon: 
+- Jejoon: Come up with a way to break UserController into multiple controller classes.
 - Raymond: Search for users function, reordering habits
