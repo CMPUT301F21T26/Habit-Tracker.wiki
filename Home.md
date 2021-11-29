@@ -4,8 +4,23 @@
 
 ##  Team Members  
   
-
-Csongor Szepesvari | Jejoon Ryu | Rahul Korde | Raymond Mo | Harman Randhawa | Steve Su
+<table>
+   <tr>
+       <td><img src="https://avatars.githubusercontent.com/u/77360262?v=4" width="200"></td>
+       <td><img src="https://avatars.githubusercontent.com/u/91702630?v=4" width="200"></td>
+<td><img src="https://avatars.githubusercontent.com/u/13240998?v=4" width="200"></td>
+<td><img src="https://avatars.githubusercontent.com/u/55664235?v=4" width="200"></td>
+<td><img src="https://avatars.githubusercontent.com/u/77299977?v=4" width="200"></td>
+   </tr>
+   <tr>
+       <td>Steve Su</td>
+<td>Harman Randhawa</td>
+<td>Csongor Szepesvari</td>
+<td>Jejoon Ryu</td>
+<td>Raymond Mo</td>
+    </tr>
+<tr>
+</table>
 
 ## **Project Part 2 Deliverables**
 * [Storyboard Sequences](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Storyboard-Sequences)
