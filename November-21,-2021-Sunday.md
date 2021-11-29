@@ -7,6 +7,10 @@
 5. Steve
 
 ### User Stories to Implement & Assigned Members
+- **01.09.01**: Csongor
+- **05.01.01**: Jejoon, Raymond
+- **05.02.01**: Jejoon, Raymond
+- **05.03.01**: Jejoon, Csongor, Raymond
 - **06.01.01**: Harman, Steve
 - **06.01.02**: Harman, Steve
 
