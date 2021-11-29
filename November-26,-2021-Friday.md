@@ -11,6 +11,7 @@ WE NEED REASONABLE INPUTS
 ### Progress
 - Raymond: Bug fixes, visual adjustments.
 - Csongor: Computer fixed! Involved resetting everything :(.
+- Jejoon: Marker follows the camera and is fixed to the center of the screen, bug fixes
 
 ### What to work on
 - Raymond: write intent test for choosing image and camera app, update UI mockup and storyboard
