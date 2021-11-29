@@ -16,3 +16,4 @@
 ### What to work on
 - Raymond: Bug fixes
 - Steve: finish implementing maps and default location
+- Csongor: fix technical problems and create visual indicator.
