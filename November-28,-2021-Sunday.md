@@ -18,4 +18,4 @@
 - Raymond: Polishing everything
 - Harman: Continue testing/looking for bugs manually
 - Jejoon: Polishing everything
-- Csongor: Finish testing and debugging, try to generate Javadocs, look over UML diagram
+- Csongor: Finish testing and debugging, try to generate Javadocs, look over UML diagram (success, except Javadocs, no solution for Arctic Fox version of android studio apparently)
