@@ -15,4 +15,5 @@
 ### What to work on
 - Jejoon: Come up with a way to break UserController into multiple controller classes.
 - Raymond: Search for users function, reordering habits
+- Harman: Work on camera/library for adding images to habit events
 - Steve: Find a way to use the camera from within the app
