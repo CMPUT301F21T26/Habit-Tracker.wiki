@@ -6,9 +6,11 @@
 4. Harman
 
 ### General Comment
-- Nothing really done today
+- Only fixed some bugs
 
 ### Progress
+- Jejoon: fix bug where habitController is null when deleting a habit event
 
 ### What to work on
 - Raymond: Polishing, bug fixing, and tests for user following user stories
+- Jejoon: set up Maps SDK
