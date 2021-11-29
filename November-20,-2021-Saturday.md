@@ -11,6 +11,8 @@
 
 ### Progress
 - Raymond: Just chillin' again. Fixed one bug.
+- Jejoon: did not do anything this day
 
 ### What to work on
 - Raymond: Write intent tests for following user stories. WAX ON WAX OFF
+- Jejoon: break _UserController_ into multiple controllers, fix a bug where the position of the first habit is 1, not 0
