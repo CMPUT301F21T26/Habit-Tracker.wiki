@@ -1,1 +1,10 @@
-d
+![Habit](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/Habit.png)
+![HabitEvent](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/HabitEvent.png)
+![Permission](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/FollowRequest.png)
+![User](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/User.png)
+![UserController](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/UserController.png)
+![HabitController](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/HabitController.png)
+![HabitEventController](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/HabitEventController.png)
+![FollowRequestController](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/FollowRequestController.png)
+![AuthController](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/part4/crc-cards/AuthController.png)
+
