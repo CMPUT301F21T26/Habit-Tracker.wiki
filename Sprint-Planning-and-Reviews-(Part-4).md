@@ -30,3 +30,4 @@ Week 3: Nov 21 - 28 **THE FINAL DESTINATION**
 5. [Thu Nov 25, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-25,-2021-Thursday): Daily Scrum
 6. [Fri Nov 26, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-26,-2021-Friday): Daily Scrum
 7. [Sat Nov 27, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-27,-2021-Saturday): Sprint Review
+8. [Sun Nov 28, 2021](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/November-28,-2021-Sunday): Daily Scrum
