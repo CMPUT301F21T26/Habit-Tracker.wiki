@@ -13,6 +13,7 @@
 - Raymond: Just chillin' again. Fixed one bug.
 - Jejoon: did not do anything this day
 - Steve: got image to save into db, worked with Jejoon and Harman
+- Csongor: The habits successfully keep track of the completion rate, even with days of no use with the app, important for visual indicator.
 
 ### What to work on
 - Raymond: Write intent tests for following user stories. WAX ON WAX OFF
