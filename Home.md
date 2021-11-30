@@ -1,6 +1,8 @@
 # Welcome to the Habit-Tracker wiki!
 ![Banner](https://github.com/CMPUT301F21T26/Habit-Tracker/blob/main/doc/HabitTrackerBanner.png)
 * [Project Problem Description](https://github.com/CMPUT301F21T26/Habit-Tracker/wiki/Problem-Project-Description)
+* Prof: Ken Wong
+* TA: Shaoyu Tang
 
 ##  Team Members  
   
